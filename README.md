@@ -21,3 +21,9 @@ Open `index.html` in the `dist/` folder after building, or run `npm run dev` for
 - Testimonials (3 reviews)
 - Location (map + contact details)
 - Footer (links + social)
+
+## Quick start
+
+1. Clone this repository.
+2. Install prerequisites from project files.
+3. Build and run the project's standard tests.
